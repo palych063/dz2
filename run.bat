@@ -1,0 +1,1 @@
+java -Xmx128m -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=./heap_dumps/ -jar target/user-app-0.0.1-SNAPSHOT.jar
