@@ -48,8 +48,8 @@ public class UserController {
             response.put("message", "User registered successfully");
 
             String cacheKey = "user_" + savedUser.getId();
-            //userCacheService.putInCache(cacheKey, savedUser);
-            //userCacheService.addToMemoryLeak();
+            userCacheService.putInCache(cacheKey, savedUser);
+            userCacheService.addToMemoryLeak();
 
             log.debug("Request saved");
             return ResponseEntity.ok(response);
